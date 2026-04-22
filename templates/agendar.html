@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card p-4 shadow">
+            <h3>Agendar Cita</h3>
+            <form action="/agendar" method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Nombre de la Mascota</label>
+                    <input type="text" name="mascota" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Nombre del Propietario</label>
+                    <input type="text" name="propietario" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Especie</label>
+                    <input type="text" name="especie" class="form-control" placeholder="Ej. Perro, Gato...">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Fecha</label>
+                    <input type="date" name="fecha" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Guardar Cita</button>
+                <a href="/" class="btn btn-link w-100 mt-2 text-decoration-none text-muted">Cancelar</a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
